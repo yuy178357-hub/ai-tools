@@ -242,9 +242,9 @@
         "单测生成",
         "IDE 原生"
       ],
-      "pricing": "Paid",
+      "pricing": "Freemium",
       "rating": 4.7,
-      "aiReason": "胜在无摩擦：装好就在你现有的 IDE 里干活，写测试和样板代码的时间基本对折。",
+      "aiReason": "适合在现有 IDE 里试用行内补全：免费版每月含 2,000 次代码补全，更高用量可选付费版。",
       "url": "https://github.com/features/copilot",
       "editorPick": false,
       "c1": "#f1f2f4",
@@ -714,33 +714,6 @@
         "hnMaxPoints": 684,
         "updatedAt": "2026-12-08T10:58:53.904Z",
         "score": 1.3
-      }
-    },
-    {
-      "name": "Sora",
-      "emoji": "🎥",
-      "category": "视频",
-      "tags": [
-        "长镜头",
-        "物理一致",
-        "叙事"
-      ],
-      "pricing": "Freemium",
-      "rating": 4.6,
-      "aiReason": "OpenAI 的视频模型（现 Sora 2，已支持原生音画）：镜头连贯、物理逻辑稳，适合做有叙事感的片段而非单纯特效。",
-      "url": "https://openai.com/sora/",
-      "editorPick": false,
-      "c1": "#e8f6ee",
-      "c2": "#d7ebe0",
-      "community": {
-        "sources": [
-          "hn",
-          "producthunt"
-        ],
-        "hnMaxPoints": 3647,
-        "phVotes": 2,
-        "updatedAt": "2026-12-08T10:58:54.168Z",
-        "score": 1.5
       }
     },
     {
@@ -1436,20 +1409,20 @@
       "c2": "#d6e6ff"
     },
     {
-      "name": "豆包 MarsCode",
+      "name": "TRAE Plugin（原豆包 MarsCode）",
       "emoji": "💻",
       "category": "代码",
       "tags": [
         "字节",
         "编程助手",
-        "云端 IDE",
-        "Trae",
-        "豆包大模型"
+        "IDE 插件",
+        "代码补全",
+        "代码解释"
       ],
-      "pricing": "Free",
+      "pricing": "CheckOfficial",
       "rating": 4.4,
-      "aiReason": "字节基于豆包大模型的 AI 开发工具（编程助手插件 + 云端 IDE，已升级为 Trae 插件）：代码补全/生成/单测/修复，国内开发者免费，超百种语言。",
-      "url": "https://www.marscode.cn",
+      "aiReason": "适合不想更换编辑器的开发者：在现有 IDE 里提供行内补全和代码解释，读陌生代码时不用来回切换。",
+      "url": "https://www.trae.cn/plugin",
       "editorPick": false,
       "c1": "#eef2fb",
       "c2": "#dde6f7"
