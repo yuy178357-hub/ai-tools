@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "tools": [
     {
       "name": "ChatGPT",
@@ -24,7 +24,7 @@
         ],
         "hnMaxPoints": 2029,
         "phVotes": 1642,
-        "updatedAt": "2026-12-23T06:09:33.138Z",
+        "updatedAt": "2026-12-24T06:16:13.327Z",
         "score": 1.5
       }
     },
@@ -49,7 +49,7 @@
           "hn"
         ],
         "hnMaxPoints": 2626,
-        "updatedAt": "2026-12-23T06:09:34.441Z",
+        "updatedAt": "2026-12-24T06:16:13.709Z",
         "score": 1.5
       }
     },
@@ -76,7 +76,7 @@
         ],
         "hnMaxPoints": 361,
         "phVotes": 4,
-        "updatedAt": "2026-12-23T06:09:35.146Z",
+        "updatedAt": "2026-12-24T06:16:14.136Z",
         "score": 1.2
       }
     },
@@ -103,7 +103,7 @@
         ],
         "hnMaxPoints": 254,
         "phVotes": 7,
-        "updatedAt": "2026-12-23T06:09:35.728Z",
+        "updatedAt": "2026-12-24T06:16:14.845Z",
         "score": 1.1
       }
     },
@@ -130,7 +130,7 @@
         ],
         "hnMaxPoints": 1377,
         "phVotes": 419,
-        "updatedAt": "2026-12-23T06:09:36.644Z",
+        "updatedAt": "2026-12-24T06:16:15.996Z",
         "score": 1.4
       }
     },
@@ -157,7 +157,7 @@
         ],
         "hnMaxPoints": 2421,
         "phVotes": 109,
-        "updatedAt": "2026-12-23T06:09:37.131Z",
+        "updatedAt": "2026-12-24T06:16:16.361Z",
         "score": 1.5
       }
     },
@@ -185,7 +185,7 @@
         ],
         "hnMaxPoints": 5,
         "phVotes": 856,
-        "updatedAt": "2026-12-23T06:09:38.002Z",
+        "updatedAt": "2026-12-24T06:16:16.935Z",
         "score": 0.4
       }
     },
@@ -229,7 +229,7 @@
         ],
         "hnMaxPoints": 1511,
         "phVotes": 23,
-        "updatedAt": "2026-12-23T06:09:38.829Z",
+        "updatedAt": "2026-12-24T06:16:18.587Z",
         "score": 1.4
       }
     },
@@ -254,7 +254,7 @@
           "hn"
         ],
         "hnMaxPoints": 2905,
-        "updatedAt": "2026-12-23T06:09:39.313Z",
+        "updatedAt": "2026-12-24T06:16:19.603Z",
         "score": 1.5
       }
     },
@@ -279,7 +279,7 @@
           "hn"
         ],
         "hnMaxPoints": 516,
-        "updatedAt": "2026-12-23T06:09:39.918Z",
+        "updatedAt": "2026-12-24T06:16:20.275Z",
         "score": 1.2
       }
     },
@@ -306,7 +306,7 @@
         ],
         "hnMaxPoints": 607,
         "phVotes": 9,
-        "updatedAt": "2026-12-23T06:09:40.385Z",
+        "updatedAt": "2026-12-24T06:16:20.717Z",
         "score": 1.3
       }
     },
@@ -331,7 +331,7 @@
           "hn"
         ],
         "hnMaxPoints": 419,
-        "updatedAt": "2026-12-23T06:09:40.859Z",
+        "updatedAt": "2026-12-24T06:16:21.173Z",
         "score": 1.2
       }
     },
@@ -358,7 +358,7 @@
         ],
         "hnMaxPoints": 302,
         "phVotes": 293,
-        "updatedAt": "2026-12-23T06:09:41.699Z",
+        "updatedAt": "2026-12-24T06:16:21.569Z",
         "score": 1.1
       }
     },
@@ -385,7 +385,7 @@
         ],
         "hnMaxPoints": 24,
         "phVotes": 266,
-        "updatedAt": "2026-12-23T06:09:42.296Z",
+        "updatedAt": "2026-12-24T06:16:21.982Z",
         "score": 0.6
       }
     },
@@ -427,7 +427,7 @@
           "hn"
         ],
         "hnMaxPoints": 725,
-        "updatedAt": "2026-12-23T06:09:43.578Z",
+        "updatedAt": "2026-12-24T06:16:22.849Z",
         "score": 1.3
       }
     },
@@ -454,7 +454,7 @@
         ],
         "hnMaxPoints": 390,
         "phVotes": 7,
-        "updatedAt": "2026-12-23T06:09:44.484Z",
+        "updatedAt": "2026-12-24T06:16:23.249Z",
         "score": 1.2
       }
     },
@@ -480,10 +480,10 @@
           "hn",
           "producthunt"
         ],
-        "githubStars": 115372,
+        "githubStars": 115418,
         "hnMaxPoints": 1705,
         "phVotes": 3,
-        "updatedAt": "2026-12-23T06:09:45.486Z",
+        "updatedAt": "2026-12-24T06:16:25.080Z",
         "score": 5
       }
     },
@@ -510,7 +510,7 @@
         ],
         "hnMaxPoints": 1315,
         "phVotes": 227,
-        "updatedAt": "2026-12-23T06:09:46.338Z",
+        "updatedAt": "2026-12-24T06:16:25.462Z",
         "score": 1.4
       }
     },
@@ -537,7 +537,7 @@
         ],
         "hnMaxPoints": 560,
         "phVotes": 1173,
-        "updatedAt": "2026-12-23T06:09:47.122Z",
+        "updatedAt": "2026-12-24T06:16:25.893Z",
         "score": 1.2
       }
     },
@@ -564,7 +564,7 @@
         ],
         "hnMaxPoints": 340,
         "phVotes": 179,
-        "updatedAt": "2026-12-23T06:09:48.204Z",
+        "updatedAt": "2026-12-24T06:16:26.367Z",
         "score": 1.2
       }
     },
@@ -608,7 +608,7 @@
         ],
         "hnMaxPoints": 3346,
         "phVotes": 15,
-        "updatedAt": "2026-12-23T06:09:49.067Z",
+        "updatedAt": "2026-12-24T06:16:27.119Z",
         "score": 1.5
       }
     },
@@ -635,7 +635,7 @@
         ],
         "hnMaxPoints": 1170,
         "phVotes": 4,
-        "updatedAt": "2026-12-23T06:09:49.596Z",
+        "updatedAt": "2026-12-24T06:16:27.489Z",
         "score": 1.4
       }
     },
@@ -662,7 +662,7 @@
         ],
         "hnMaxPoints": 2373,
         "phVotes": 11,
-        "updatedAt": "2026-12-23T06:09:50.132Z",
+        "updatedAt": "2026-12-24T06:16:27.822Z",
         "score": 1.5
       }
     },
@@ -687,7 +687,7 @@
           "producthunt"
         ],
         "phVotes": 3,
-        "updatedAt": "2026-12-23T06:09:50.711Z",
+        "updatedAt": "2026-12-24T06:16:28.110Z",
         "score": 0
       }
     },
@@ -712,7 +712,7 @@
           "hn"
         ],
         "hnMaxPoints": 684,
-        "updatedAt": "2026-12-23T06:09:51.717Z",
+        "updatedAt": "2026-12-24T06:16:28.515Z",
         "score": 1.3
       }
     },
@@ -739,7 +739,7 @@
         ],
         "hnMaxPoints": 3647,
         "phVotes": 2,
-        "updatedAt": "2026-12-23T06:09:52.660Z",
+        "updatedAt": "2026-12-24T06:16:28.859Z",
         "score": 1.5
       }
     },
@@ -766,7 +766,7 @@
         ],
         "hnMaxPoints": 2445,
         "phVotes": 394,
-        "updatedAt": "2026-12-23T06:09:53.340Z",
+        "updatedAt": "2026-12-24T06:16:29.361Z",
         "score": 1.5
       }
     },
@@ -793,7 +793,7 @@
         ],
         "hnMaxPoints": 234,
         "phVotes": 8,
-        "updatedAt": "2026-12-23T06:09:53.973Z",
+        "updatedAt": "2026-12-24T06:16:29.765Z",
         "score": 1.1
       }
     },
@@ -818,7 +818,7 @@
           "hn"
         ],
         "hnMaxPoints": 2107,
-        "updatedAt": "2026-12-23T06:09:54.846Z",
+        "updatedAt": "2026-12-24T06:16:30.127Z",
         "score": 1.5
       }
     },
@@ -862,7 +862,7 @@
         ],
         "hnMaxPoints": 51,
         "phVotes": 94,
-        "updatedAt": "2026-12-23T06:09:56.715Z",
+        "updatedAt": "2026-12-24T06:16:31.428Z",
         "score": 0.8
       }
     },
@@ -887,7 +887,7 @@
           "hn"
         ],
         "hnMaxPoints": 664,
-        "updatedAt": "2026-12-23T06:09:57.599Z",
+        "updatedAt": "2026-12-24T06:16:31.766Z",
         "score": 1.3
       }
     },
@@ -912,7 +912,7 @@
           "hn"
         ],
         "hnMaxPoints": 46,
-        "updatedAt": "2026-12-23T06:09:58.030Z",
+        "updatedAt": "2026-12-24T06:16:32.044Z",
         "score": 0.8
       }
     },
@@ -937,7 +937,7 @@
           "hn"
         ],
         "hnMaxPoints": 14,
-        "updatedAt": "2026-12-23T06:09:58.619Z",
+        "updatedAt": "2026-12-24T06:16:32.369Z",
         "score": 0.5
       }
     },
@@ -964,7 +964,7 @@
         ],
         "hnMaxPoints": 1727,
         "phVotes": 2,
-        "updatedAt": "2026-12-23T06:09:59.263Z",
+        "updatedAt": "2026-12-24T06:16:32.737Z",
         "score": 1.5
       }
     },
@@ -989,7 +989,7 @@
           "hn"
         ],
         "hnMaxPoints": 3,
-        "updatedAt": "2026-12-23T06:09:59.728Z",
+        "updatedAt": "2026-12-24T06:16:33.155Z",
         "score": 0.3
       }
     },
@@ -1014,7 +1014,7 @@
           "hn"
         ],
         "hnMaxPoints": 1055,
-        "updatedAt": "2026-12-23T06:10:00.328Z",
+        "updatedAt": "2026-12-24T06:16:33.511Z",
         "score": 1.4
       }
     },
@@ -1040,10 +1040,10 @@
           "hn",
           "producthunt"
         ],
-        "githubStars": 72308,
+        "githubStars": 72326,
         "hnMaxPoints": 198,
         "phVotes": 105,
-        "updatedAt": "2026-12-23T06:10:01.407Z",
+        "updatedAt": "2026-12-24T06:16:34.273Z",
         "score": 4.4
       }
     },
@@ -1070,7 +1070,7 @@
         ],
         "hnMaxPoints": 844,
         "phVotes": 89,
-        "updatedAt": "2026-12-23T06:10:02.530Z",
+        "updatedAt": "2026-12-24T06:16:34.603Z",
         "score": 1.3
       }
     },
@@ -1097,7 +1097,7 @@
         ],
         "hnMaxPoints": 240,
         "phVotes": 126,
-        "updatedAt": "2026-12-23T06:10:03.908Z",
+        "updatedAt": "2026-12-24T06:16:34.959Z",
         "score": 1.1
       }
     },
@@ -1124,7 +1124,7 @@
         ],
         "hnMaxPoints": 1485,
         "phVotes": 649,
-        "updatedAt": "2026-12-23T06:10:05.805Z",
+        "updatedAt": "2026-12-24T06:16:35.310Z",
         "score": 1.4
       }
     },
@@ -1151,7 +1151,7 @@
         ],
         "hnMaxPoints": 6,
         "phVotes": 463,
-        "updatedAt": "2026-12-23T06:10:07.385Z",
+        "updatedAt": "2026-12-24T06:16:35.638Z",
         "score": 0.4
       }
     },
@@ -1178,9 +1178,9 @@
           "github",
           "hn"
         ],
-        "githubStars": 396641,
+        "githubStars": 396694,
         "hnMaxPoints": 1349,
-        "updatedAt": "2026-12-23T06:10:10.726Z",
+        "updatedAt": "2026-12-24T06:16:36.229Z",
         "score": 4.9
       }
     },
@@ -1224,9 +1224,9 @@
           "github",
           "hn"
         ],
-        "githubStars": 163565,
+        "githubStars": 163618,
         "hnMaxPoints": 185,
-        "updatedAt": "2026-12-23T06:10:14.658Z",
+        "updatedAt": "2026-12-24T06:16:37.237Z",
         "score": 4.5
       }
     },
@@ -1327,7 +1327,7 @@
           "hn"
         ],
         "hnMaxPoints": 153,
-        "updatedAt": "2026-12-23T06:10:24.338Z",
+        "updatedAt": "2026-12-24T06:16:38.708Z",
         "score": 1
       }
     },
@@ -1355,7 +1355,7 @@
         ],
         "hnMaxPoints": 374,
         "phVotes": 445,
-        "updatedAt": "2026-12-23T06:10:25.032Z",
+        "updatedAt": "2026-12-24T06:16:39.100Z",
         "score": 1.2
       }
     },
@@ -1495,7 +1495,7 @@
           "hn"
         ],
         "hnMaxPoints": 52,
-        "updatedAt": "2026-12-23T06:10:35.559Z",
+        "updatedAt": "2026-12-24T06:16:41.035Z",
         "score": 0.8
       }
     },
@@ -1522,7 +1522,7 @@
           "hn"
         ],
         "hnMaxPoints": 1063,
-        "updatedAt": "2026-12-23T06:10:36.334Z",
+        "updatedAt": "2026-12-24T06:16:41.288Z",
         "score": 1.4
       }
     },
@@ -1549,9 +1549,9 @@
           "github",
           "hn"
         ],
-        "githubStars": 21022,
+        "githubStars": 21025,
         "hnMaxPoints": 307,
-        "updatedAt": "2026-12-23T06:10:37.510Z",
+        "updatedAt": "2026-12-24T06:16:41.937Z",
         "score": 4.2
       }
     }
